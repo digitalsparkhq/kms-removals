@@ -2,13 +2,13 @@
 @import "tailwindcss";
 
 @theme {
-  /* TM & CO Brand Colors extracted from logo */
-  --color-brand-navy: #4b515b; /* Charcoal/Dark Grey */
-  --color-brand-teal: #c69c3e; /* Gold/Mustard */
-  --color-brand-light: #fafafa; /* Clean off-white */
+  /* KMS Removals Brand Colors */
+  --color-brand-navy: #0a0a3c; /* Deep KMS Navy */
+  --color-brand-teal: #00d2ff; /* KMS Bright Cyan/Light Blue */
+  --color-brand-light: #f8fafc; 
 
   --font-sans: "Inter", system-ui, sans-serif;
   --font-heading: "Montserrat", system-ui, sans-serif;
 
-  --shadow-subtle: 0 4px 6px -1px rgba(75, 81, 91, 0.05), 0 2px 4px -1px rgba(75, 81, 91, 0.03);
+  --shadow-subtle: 0 4px 6px -1px rgba(10, 10, 60, 0.05), 0 2px 4px -1px rgba(10, 10, 60, 0.03);
 }
