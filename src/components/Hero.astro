@@ -1,0 +1,168 @@
+---
+// src/components/Hero.astro
+---
+
+<section class="relative pt-20 pb-32 lg:pt-32 lg:pb-48 bg-brand-navy" id="hero-section">
+  
+  <div class="absolute inset-0 overflow-hidden z-0">
+    <div id="bg-bottom" class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1604014237800-1c9102c219da?q=80&w=2940&auto=format&fit=crop');"></div>
+    <div id="puzzle-layer" class="absolute inset-0"></div>
+    <div class="absolute inset-0 bg-brand-navy/85 mix-blend-multiply"></div>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
+    <div class="max-w-3xl text-white animate-fade-up">
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-heading font-bold tracking-tight mb-6 leading-tight">
+        Leading Property Maintenance & <span class="text-brand-teal">Waste Removal</span> across the UK.
+      </h1>
+      <p class="text-lg sm:text-xl mb-8 text-brand-light/90 font-sans max-w-xl">
+        Fast, reliable, fully licensed, and insured. The team at TM & CO handles everything from commercial upkeep to full property strip-outs.
+      </p>
+      
+      <div class="flex flex-col sm:flex-row gap-4 mb-8">
+        <button class="quote-trigger inline-flex justify-center items-center px-8 py-3.5 border border-transparent text-base font-bold rounded-md text-white bg-brand-teal hover:bg-white hover:text-brand-navy transition-colors font-heading shadow-md cursor-pointer">
+          Get a Free Quote
+        </button>
+        <a href="#our-work" class="inline-flex justify-center items-center px-8 py-3.5 border-2 border-brand-teal text-base font-bold rounded-md text-brand-teal hover:bg-brand-teal hover:text-white transition-colors font-heading">
+          View Our Work
+        </a>
+      </div>
+
+      <div class="flex flex-wrap gap-6 items-center text-sm font-semibold text-brand-light/80">
+        <div class="flex items-center">
+          <svg class="w-5 h-5 mr-2 text-brand-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          Fully Licensed Waste Carrier
+        </div>
+        <div class="flex items-center">
+          <svg class="w-5 h-5 mr-2 text-brand-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          Fully Insured
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="absolute -bottom-16 left-0 w-full px-4 sm:px-6 lg:px-8 z-20 hidden md:block">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+      
+      <div class="bg-white rounded-lg shadow-subtle p-6 flex flex-col items-center text-center border-t-4 border-brand-teal animate-fade-up animation-delay-100">
+        <div class="bg-brand-light p-3 rounded-full mb-4 text-brand-teal">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
+        </div>
+        <h3 class="font-heading font-bold text-brand-navy mb-2">Waste Removal</h3>
+        <p class="text-sm text-gray-600">Swift garden clear-outs, old furniture removal, and household clutter disposal.</p>
+      </div>
+
+      <div class="bg-white rounded-lg shadow-subtle p-6 flex flex-col items-center text-center border-t-4 border-brand-teal animate-fade-up animation-delay-200">
+        <div class="bg-brand-light p-3 rounded-full mb-4 text-brand-teal">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+        </div>
+        <h3 class="font-heading font-bold text-brand-navy mb-2">Property Maintenance</h3>
+        <p class="text-sm text-gray-600">Reliable, regular upkeep programs tailored for both residential and commercial clients.</p>
+      </div>
+
+      <div class="bg-white rounded-lg shadow-subtle p-6 flex flex-col items-center text-center border-t-4 border-brand-teal animate-fade-up animation-delay-300">
+        <div class="bg-brand-light p-3 rounded-full mb-4 text-brand-teal">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+        </div>
+        <h3 class="font-heading font-bold text-brand-navy mb-2">Full Strip-Outs</h3>
+        <p class="text-sm text-gray-600">Comprehensive strip-outs ensuring spaces are perfectly cleared for customers moving out.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="hidden md:block h-24 bg-brand-light"></div>
+
+<style>
+  .animate-fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 1.5s ease-out forwards;
+  }
+  
+  .animation-delay-100 { animation-delay: 300ms; }
+  .animation-delay-200 { animation-delay: 600ms; }
+  .animation-delay-300 { animation-delay: 900ms; }
+
+  @keyframes fadeUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+</style>
+
+<script>
+  // Updated Unsplash images for Waste Removal & Maintenance
+  const images = [
+    'https://images.unsplash.com/photo-1604014237800-1c9102c219da?q=80&w=2940&auto=format&fit=crop', // Boxes/Clearout
+    'https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=2940&auto=format&fit=crop', // Maintenance/Cleaning
+    'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?q=80&w=2940&auto=format&fit=crop'  // Tools/Commercial
+  ];
+  
+  let currentIndex = 0;
+  const puzzleLayer = document.getElementById('puzzle-layer');
+  const bottomBg = document.getElementById('bg-bottom');
+  
+  const cols = 6;
+  const rows = 4;
+
+  function initPuzzle() {
+    if(!puzzleLayer) return;
+    
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        const tile = document.createElement('div');
+        tile.className = 'absolute inset-0 bg-cover bg-center';
+        tile.style.backgroundImage = `url(${images[0]})`;
+        tile.style.transition = 'opacity 0.4s ease-out';
+        
+        const top = (r / rows) * 100;
+        const bottom = 100 - ((r + 1) / rows) * 100;
+        const left = (c / cols) * 100;
+        const right = 100 - ((c + 1) / cols) * 100;
+        
+        tile.style.clipPath = `inset(${top}% ${right}% ${bottom}% ${left}%)`;
+        puzzleLayer.appendChild(tile);
+      }
+    }
+  }
+
+  function triggerPuzzleTransition() {
+    if(!puzzleLayer || !bottomBg) return;
+
+    const nextIndex = (currentIndex + 1) % images.length;
+    
+    bottomBg.style.backgroundImage = `url(${images[nextIndex]})`;
+
+    const tiles = Array.from(puzzleLayer.children) as HTMLElement[];
+    const shuffledTiles = [...tiles].sort(() => Math.random() - 0.5);
+
+    shuffledTiles.forEach((tile, i) => {
+      setTimeout(() => {
+        tile.style.opacity = '0';
+      }, i * 30); 
+    });
+
+    setTimeout(() => {
+      tiles.forEach(tile => {
+        tile.style.transition = 'none'; 
+        tile.style.backgroundImage = `url(${images[nextIndex]})`;
+        tile.style.opacity = '1';
+      });
+      
+      void puzzleLayer.offsetWidth;
+      
+      tiles.forEach(tile => {
+        tile.style.transition = 'opacity 0.4s ease-out';
+      });
+      
+      currentIndex = nextIndex;
+    }, (tiles.length * 30) + 500);
+  }
+
+  initPuzzle();
+  setInterval(triggerPuzzleTransition, 5000);
+</script>
